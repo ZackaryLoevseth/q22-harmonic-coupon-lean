@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Harmonic.firstMoment",
+    "Harmonic.secondMoment",
+    "Harmonic.thirdMoment",
+    "Harmonic.centered",
+    "Harmonic.seenBefore",
+    "Harmonic.strictCrossing",
+    "Harmonic.avg_const",
+    "Harmonic.fourthMoment",
+    "Harmonic.fourthCentered",
+    "Harmonic.seenRealBefore",
+    "Harmonic.seenRealNonneg",
+    "Harmonic.strictCrossingReal"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

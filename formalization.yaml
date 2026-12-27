@@ -1,0 +1,156 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Gaussian fluctuations, centering transition and sharp normal correction at the harmonic coupon threshold — scoped Lean companion",
+    "description": "Finite weighted Bernoulli first through fourth moment identities in a commutative ring and strict crossing for sorted natural ranks/integer masses or arbitrary linearly ordered times/nonnegative real masses. Probabilistic independence, exponential clocks, CLT, asymptotic moment and Fourier/calibration arguments are not formalized.",
+    "authors": [
+      "Zackary Loevseth"
+    ],
+    "responsible_maintainers": [
+      "Zackary Loevseth"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.PR"
+    ],
+    "msc2020": [
+      "60C05"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Gaussian fluctuations, centering transition and sharp normal correction at the harmonic coupon threshold",
+      "authors": [
+        "Zackary Loevseth"
+      ],
+      "type": "other",
+      "location": "Companion manuscript, December 2026, private draft; no public paper identifier yet.",
+      "relationship": "formalizes",
+      "note": "Finite weighted Bernoulli first through fourth moment identities in a commutative ring and strict crossing for sorted natural ranks/integer masses or arbitrary linearly ordered times/nonnegative real masses. Probabilistic independence, exponential clocks, CLT, asymptotic moment and Fourier/calibration arguments are not formalized."
+    }
+  ],
+  "status": {
+    "scope": "Finite weighted Bernoulli first through fourth moment identities in a commutative ring and strict crossing for sorted natural ranks/integer masses or arbitrary linearly ordered times/nonnegative real masses. Probabilistic independence, exponential clocks, CLT, asymptotic moment and Fourier/calibration arguments are not formalized.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "GPT (OpenAI)"
+        ],
+        "framework": "Codex",
+        "tool_setup": "Independent research lanes authored and ported Lean source, checked statement scope, and ran pinned Lean compilation and axiom checks."
+      }
+    ],
+    "notes": "Zackary Loevseth designed the orchestration and verification workflow."
+  },
+  "fidelity": {
+    "divergences": "Finite weighted Bernoulli first through fourth moment identities in a commutative ring and strict crossing for sorted natural ranks/integer masses or arbitrary linearly ordered times/nonnegative real masses. Probabilistic independence, exponential clocks, CLT, asymptotic moment and Fourier/calibration arguments are not formalized."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewers": [
+      "GPT (OpenAI)"
+    ],
+    "notes": "Independent exact statement fidelity review passed. Pinned Lean direct compiler and target standard axiom audits passed. Official full mechanical run and registration not yet executed."
+  },
+  "alignment": {
+    "statements": [
+      {
+        "source": "Finite weighted Bernoulli first through fourth moment identities in a commutative ring and strict crossing for sorted natural ranks/integer masses or arbitrary linearly ordered times/nonnegative real masses. Probabilistic independence, exponential clocks, CLT, asymptotic moment and Fourier/calibration arguments are not formalized.",
+        "lean": "Harmonic.firstMoment",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Finite weighted Bernoulli first through fourth moment identities in a commutative ring and strict crossing for sorted natural ranks/integer masses or arbitrary linearly ordered times/nonnegative real masses. Probabilistic independence, exponential clocks, CLT, asymptotic moment and Fourier/calibration arguments are not formalized.",
+        "lean": "Harmonic.secondMoment",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Finite weighted Bernoulli first through fourth moment identities in a commutative ring and strict crossing for sorted natural ranks/integer masses or arbitrary linearly ordered times/nonnegative real masses. Probabilistic independence, exponential clocks, CLT, asymptotic moment and Fourier/calibration arguments are not formalized.",
+        "lean": "Harmonic.thirdMoment",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Finite weighted Bernoulli first through fourth moment identities in a commutative ring and strict crossing for sorted natural ranks/integer masses or arbitrary linearly ordered times/nonnegative real masses. Probabilistic independence, exponential clocks, CLT, asymptotic moment and Fourier/calibration arguments are not formalized.",
+        "lean": "Harmonic.centered",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Finite weighted Bernoulli first through fourth moment identities in a commutative ring and strict crossing for sorted natural ranks/integer masses or arbitrary linearly ordered times/nonnegative real masses. Probabilistic independence, exponential clocks, CLT, asymptotic moment and Fourier/calibration arguments are not formalized.",
+        "lean": "Harmonic.seenBefore",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Finite weighted Bernoulli first through fourth moment identities in a commutative ring and strict crossing for sorted natural ranks/integer masses or arbitrary linearly ordered times/nonnegative real masses. Probabilistic independence, exponential clocks, CLT, asymptotic moment and Fourier/calibration arguments are not formalized.",
+        "lean": "Harmonic.strictCrossing",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Finite weighted Bernoulli first through fourth moment identities in a commutative ring and strict crossing for sorted natural ranks/integer masses or arbitrary linearly ordered times/nonnegative real masses. Probabilistic independence, exponential clocks, CLT, asymptotic moment and Fourier/calibration arguments are not formalized.",
+        "lean": "Harmonic.avg_const",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Finite weighted Bernoulli first through fourth moment identities in a commutative ring and strict crossing for sorted natural ranks/integer masses or arbitrary linearly ordered times/nonnegative real masses. Probabilistic independence, exponential clocks, CLT, asymptotic moment and Fourier/calibration arguments are not formalized.",
+        "lean": "Harmonic.fourthMoment",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Finite weighted Bernoulli first through fourth moment identities in a commutative ring and strict crossing for sorted natural ranks/integer masses or arbitrary linearly ordered times/nonnegative real masses. Probabilistic independence, exponential clocks, CLT, asymptotic moment and Fourier/calibration arguments are not formalized.",
+        "lean": "Harmonic.fourthCentered",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Finite weighted Bernoulli first through fourth moment identities in a commutative ring and strict crossing for sorted natural ranks/integer masses or arbitrary linearly ordered times/nonnegative real masses. Probabilistic independence, exponential clocks, CLT, asymptotic moment and Fourier/calibration arguments are not formalized.",
+        "lean": "Harmonic.seenRealBefore",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Finite weighted Bernoulli first through fourth moment identities in a commutative ring and strict crossing for sorted natural ranks/integer masses or arbitrary linearly ordered times/nonnegative real masses. Probabilistic independence, exponential clocks, CLT, asymptotic moment and Fourier/calibration arguments are not formalized.",
+        "lean": "Harmonic.seenRealNonneg",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Finite weighted Bernoulli first through fourth moment identities in a commutative ring and strict crossing for sorted natural ranks/integer masses or arbitrary linearly ordered times/nonnegative real masses. Probabilistic independence, exponential clocks, CLT, asymptotic moment and Fourier/calibration arguments are not formalized.",
+        "lean": "Harmonic.strictCrossingReal",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      }
+    ]
+  },
+  "acknowledgements": "Lean 4 and Mathlib."
+}
